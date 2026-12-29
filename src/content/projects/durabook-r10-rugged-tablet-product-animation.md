@@ -12,8 +12,8 @@ categories:
   - product-animation
   - commercial
 shortDescription:
-  zh: "Glowpacity product line commercial for Nomel"
-  en: "Glowpacity product line commercial for Nomel"
+  zh: "為 Durabook R10 強固型平板製作的 3D 產品動畫。"
+  en: "3D product animation for the Durabook R10 rugged tablet."
 heroImage: "/projects/durabook-r10-rugged-tablet-product-animation/1.png"
 revealImage: "/projects/durabook-r10-rugged-tablet-product-animation/0.jpg"
 

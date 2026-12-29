@@ -11,8 +11,8 @@ categories:
   - commercial
   - product-animation
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 ASUS 華碩軍規級耐用特色製作的 3D 產品動畫。"
+  en: "3D product animation highlighting ASUS's military-grade durability."
 heroImage: "/projects/asus-military-grade-product-animation/2.jpg"
 stills:
   

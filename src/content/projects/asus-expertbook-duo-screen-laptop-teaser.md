@@ -2,7 +2,7 @@
 popularity: 25
 title:
   zh: "ASUS Expertbook Duo 預告片"
-  en: "ASUS Experbook Duo Teaser"
+  en: "ASUS Expertbook Duo Teaser"
 client: "ASUS 華碩"
 date: 2023-11-01
 disciplines:
@@ -11,8 +11,8 @@ categories:
   - commercial
   - product-animation
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 ASUS Expertbook Duo 雙螢幕筆電製作的 3D 產品動畫預告片。"
+  en: "3D product animation teaser for the ASUS Expertbook Duo dual-screen laptop."
 heroImage: "/projects/asus-expertbook-duo-screen-laptop-teaser/1.png"
 stills:
   

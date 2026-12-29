@@ -12,8 +12,8 @@ disciplines:
 categories:
   - commercial
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為波波錢包 PoWallet App 廣告製作的視覺特效與合成。"
+  en: "VFX and compositing for the PoWallet app commercial."
 heroImage: "/projects/powallet-app-commercial/1.png"
 stills:
   

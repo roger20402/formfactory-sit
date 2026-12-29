@@ -12,8 +12,8 @@ disciplines:
 categories:
   - music-video
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為陳華《在極度愛你的日子裡》MV 製作的視覺特效與合成。"
+  en: "VFX and compositing for HuaChen's music video《Days of Profound Love for You》."
 heroImage: "/projects/huachen-days-of-profound-love-for-you-mv/2.png"
 revealImage: "/projects/huachen-days-of-profound-love-for-you-mv/0.jpg"
 stills:

@@ -3,8 +3,8 @@
 
 popularity: 15
 title:
-  zh: "kavalan-cocktail-commercial"
-  en: "kavalan-cocktail-commercial"
+  zh: "Kavalan 噶瑪蘭 調酒廣告"
+  en: "Kavalan Cocktail Commercial"
 client: "Kavalan 噶瑪蘭"
 date: 2022-03-01
 disciplines:
@@ -13,8 +13,8 @@ categories:
   - commercial
   - product-animation
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 Kavalan 噶瑪蘭調酒製作的 3D 產品動畫廣告。"
+  en: "3D product animation commercial for Kavalan's cocktails."
 heroImage: "/projects/kavalan-cocktail-commercial/1.png"
 stills:
   

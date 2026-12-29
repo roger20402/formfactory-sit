@@ -11,8 +11,8 @@ disciplines:
 categories:
   - commercial
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 ASUS Zenbook Duo 雙螢幕筆電預告片製作的視覺特效與合成。"
+  en: "VFX and compositing for the ASUS Zenbook Duo dual-screen laptop teaser."
 heroImage: "/projects/asus-zenbook-duo-teaser/1.png"
 stills:
   

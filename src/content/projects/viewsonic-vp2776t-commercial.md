@@ -15,8 +15,8 @@ disciplines:
 categories:
   - commercial
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 ViewSonic ColorPro VP2776T-4K 螢幕廣告製作的 3D 動畫、視覺特效、合成與 DI 後期。"
+  en: "3D animation, VFX, compositing and digital intermediate for the ViewSonic ColorPro VP2776T-4K monitor commercial."
 heroImage: "/projects/viewsonic-vp2776t-commercial/1.jpg"
 revealImage: "/projects/viewsonic-vp2776t-commercial/0.jpg"
   

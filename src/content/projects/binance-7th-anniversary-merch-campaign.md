@@ -8,14 +8,14 @@ date: 2024-06-01
 disciplines:
   - vfx
   - compositing
-  - 3D animation
+  - 3d-animation
 categories:
   - product-animation
   - branding
   - commercial
 shortDescription:
-  zh: "Intenza - 產品動畫"
-  en: "Intenza - Product Video"
+  zh: "為 Binance 幣安七週年紀念商品活動影片製作的 3D 動畫、視覺特效與合成。"
+  en: "3D animation, VFX and compositing for Binance's 7th anniversary merch campaign video."
 heroImage: "/projects/binance-7th-anniversary-merch-campaign/1.png"
 stills:
   
