@@ -39,11 +39,11 @@ featured: true
 
 <div class="lang-zh">
 
-這個專案的製作從前期籌備就面臨了不少挑戰。在場景設計階段，我們與導演進行了大量討論，反覆確認道具配置與整體佈景的視覺邏輯。原本場景中規劃了大量植栽，以呈現人工島上的自然感，但考量到後製去背的複雜程度，最終決定將植物全數移除——密集的枝葉對去背作業而言幾乎是噩夢。
+這個專案從前期籌備開始，就與導演密切合作。在場景設計階段，我們進行了大量討論，反覆確認道具配置與整體佈景的視覺邏輯。原本場景中規劃了大量植栽，以呈現人工島上的自然感；考量到後製去背的乾淨度，最終決定將植物移除，讓畫面更簡潔，也讓後製能把心力集中在人物身上。
 
-這次拍攝採用的並非標準的綠幕或藍幕，而是灰色背景。灰幕的去背本身就比標準色鍵困難許多，而更大的挑戰在於郭雪芙當天穿著全黑服裝、且本身擁有一頭黑色長髮。黑色主體對上灰色背景，兩者之間的對比極為有限，邊緣幾乎無法準確判斷，尤其是髮絲的細節處理，在整個後製過程中耗費了大量時間反覆修整。
+這次拍攝採用的並非標準的綠幕或藍幕，而是灰色背景。郭雪芙當天穿著全黑服裝，搭配一頭黑色長髮，黑色主體與灰色背景之間的對比相當細微，因此邊緣的處理需要格外細膩，尤其是髮絲的部分，我們透過反覆修整，盡可能保留自然的細節。
 
-可以說，去背是這支 MV 整個製作流程中最耗時、也最接近極限的一關。
+去背是這支 MV 後製的核心，也是投入最多心力的環節。
 
 在這個專案中，處理灰幕的經驗讓我們更深刻理解：在需要精確去背的拍攝中，綠幕與藍幕之所以成為業界標準，是有其不可取代的技術理由的。這次製作成為了一次紮實的實戰學習——關於色鍵的極限，以及什麼時候該果斷轉向逐幀手繪遮罩。
 
@@ -51,11 +51,11 @@ featured: true
 
 <div class="lang-en">
 
-The production challenges on this project began long before post. During pre-production, extensive discussions took place around prop placement and the overall set design. The original concept included substantial greenery and plantation across the artificial island set — but these were ultimately removed entirely, as dense foliage would have made the keying process in post nearly impossible to manage cleanly.
+This project was a close collaboration with the director from pre-production onward. During set design, we had extensive discussions about prop placement and the visual logic of the set as a whole. The original concept included substantial greenery across the artificial island. With clean keying in mind, the plants were eventually removed, which simplified the frame and let the post work focus on the performer.
 
-The shoot itself presented an unusually difficult keying scenario. Rather than a standard green or blue screen, the background was grey — already a more demanding surface to key. The difficulty was compounded significantly by the fact that Puff Kuo was dressed entirely in black, with black hair. With dark subject matter against a grey background, the contrast between edge and environment was minimal throughout, and extracting clean edges — particularly around fine hair detail — pushed the limits of what keying could realistically achieve.
+Rather than a standard green or blue screen, the shoot used a grey background. Puff Kuo was dressed entirely in black, with long black hair, so the contrast between subject and background was subtle. The edges called for a careful touch, particularly around the hair, where we refined the work over many passes to keep as much natural detail as possible.
 
-The keying process was by far the most time-consuming and technically demanding stage of the entire project.
+Keying was at the heart of the post-production on this MV, and the stage that received the most care.
 
 The project also deepened our understanding of rotoscoping as a fallback discipline — and reinforced why green and blue remain the industry standard for keying. Grey screen, however aesthetically neutral it may seem on set, offers the compositor almost no technical advantage. What this production taught us, more than anything, is where the limits of keying lie — and when to abandon it entirely in favour of frame-by-frame roto work.
 
