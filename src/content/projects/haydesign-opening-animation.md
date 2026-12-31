@@ -14,6 +14,7 @@ disciplines:
   - compositing
   - di
   - 3d-animation
+  - 3d-modeling
 
 categories:
   - commercial

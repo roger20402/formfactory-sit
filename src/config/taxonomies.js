@@ -4,6 +4,7 @@
 export const disciplines = [
   { id: "vfx",          zh: "視覺特效",  en: "VFX" },
   { id: "3d-animation", zh: "3D 動畫",   en: "3D Animation" },
+  { id: "3d-modeling",  zh: "3D 建模",   en: "3D Modeling" },
   { id: "compositing",  zh: "合成",      en: "Compositing" },
   { id: "di",           zh: "DI 後期",   en: "Digital Intermediate" },
   { id: "2d-animation", zh: "2D 動畫",   en: "2D Animation" },
