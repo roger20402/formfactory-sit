@@ -465,7 +465,7 @@ const currentPath = Astro.url.pathname;
 <script is:inline>
   (function () {
     const savedTheme = localStorage.getItem("theme");
-    if (savedTheme === "dark") {
+    if (savedTheme !== "light") {
       document.documentElement.setAttribute("data-theme", "dark");
     }
     const savedLang = localStorage.getItem("lang");
