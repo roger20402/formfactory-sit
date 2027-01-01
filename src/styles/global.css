@@ -549,6 +549,29 @@ body:has(.hero) .site-header {
   margin-bottom: 20px;
 }
 
+.project-content .tag-group-bottom {
+  margin-top: 32px;
+}
+
+/* Clickable tags: open the Works page search */
+.project-content .tag-link {
+  display: inline-block;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.project-content .tag-link:hover,
+.project-content .tag-link:focus-visible {
+  background: #111;
+  color: #fff;
+}
+
+:root[data-theme="dark"] .project-content .tag-link:hover,
+:root[data-theme="dark"] .project-content .tag-link:focus-visible {
+  background: #f5f5f5;
+  color: #111;
+}
+
 .project-content .tag-group-title {
   font-size: 12px;
   font-weight: 600;

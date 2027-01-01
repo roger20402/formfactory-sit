@@ -16,6 +16,9 @@ const projects = defineCollection({
     disciplines: z.array(z.string()),
     categories:  z.array(z.string()),
 
+    // Free-form tags: shown under the long description and searchable on /works
+    tags: z.array(z.union([z.string(), z.number()]).transform(String)).optional(),
+
     shortDescription: z.object({
       zh: z.string(),
       en: z.string().optional(),

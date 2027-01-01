@@ -10,6 +10,8 @@ disciplines:
   - 3d-animation
 categories:
   - launch-event
+tags:
+  - "Green Screen"
 shortDescription:
   zh: "為 ASUS 華碩 CES 2025 發表會製作的開場動畫，以 3D 城市場景與 VFX 合成呈現品牌視覺。"
   en: "Opening animation for ASUS's CES 2025 launch event, featuring 3D city environment and VFX compositing."

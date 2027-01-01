@@ -9,6 +9,9 @@ disciplines:
   - 3d-animation
 categories:
   - product-animation
+tags:
+  - "Scooter"
+  - "Instructional"
 shortDescription:
   zh: "為 Jowua 電動滑板車產品線製作的 3D 拆解與組裝示範動畫。"
   en: "3D disassembly and assembly demonstration animation for Jowua's electric scooter product line."

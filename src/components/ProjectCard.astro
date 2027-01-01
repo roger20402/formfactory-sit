@@ -1,4 +1,6 @@
 ---
+import { disciplines as disciplineList, categories as categoryList } from "../config/taxonomies.js";
+
 const { project } = Astro.props;
 
 const titleZh = typeof project.data.title === 'string'
@@ -17,9 +19,24 @@ const disciplines = project.data.disciplines.join(",");
 const categories = project.data.categories.join(",");
 const date = project.data.date.toISOString();
 const href = `/works/${slug}`;
+
+// Text the Works page search bar looks through
+const tagText = (list, ids) =>
+  list.filter((t) => ids.includes(t.id)).map((t) => `${t.zh} ${t.en}`);
+const searchText = [
+  titleZh,
+  titleEn,
+  client,
+  project.data.shortDescription?.zh,
+  project.data.shortDescription?.en,
+  ...tagText(disciplineList, project.data.disciplines),
+  ...tagText(categoryList, project.data.categories),
+  ...(project.data.tags || []),
+].filter(Boolean).join(" ").normalize("NFKC").toLowerCase();
+
 const cardClass = revealImage ? "project-card has-reveal" : "project-card";
 ---
-<a class={cardClass} href={href} data-disciplines={disciplines} data-categories={categories} data-date={date} data-popularity={project.data.popularity}>
+<a class={cardClass} href={href} data-disciplines={disciplines} data-categories={categories} data-date={date} data-popularity={project.data.popularity} data-search={searchText}>
   <div class="card-image">
     <img data-src={heroImage} src="" alt={titleZh} class="card-img-base lazy" />
     {revealImage && <img data-src={revealImage} src="" alt="" class="card-img-reveal lazy" />}

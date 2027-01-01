@@ -61,6 +61,19 @@ const projects = allProjects.sort(
           <span class="lang-zh">作品</span>
           <span class="lang-en">Works</span>
         </h1>
+        <div class="search-control" role="search">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.2" y2="16.2"></line>
+          </svg>
+          <input type="text" id="works-search" class="search-input" placeholder="搜尋作品" aria-label="搜尋作品" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+          <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="6" y1="18" x2="18" y2="6"></line>
+            </svg>
+          </button>
+        </div>
         <div class="header-meta">
           <p class="result-count">{projects.length} projects</p>
           <div class="sort-control" id="sort-control">
@@ -146,6 +159,10 @@ const projects = allProjects.sort(
           {projects.map((project) => (
             <ProjectCard project={project} />
           ))}
+          <p class="no-results" id="no-results" hidden>
+            <span class="lang-zh">找不到符合的作品</span>
+            <span class="lang-en">No matching projects</span>
+          </p>
         </div>
       </div>
     </main>
@@ -222,10 +239,12 @@ const projects = allProjects.sort(
     justify-content: space-between;
     align-items: flex-end;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 16px 32px;
   }
 
+  /* Same width as the filter sidebar, so the search bar lines up with the grid */
   .page-header h1 {
+    width: 240px;
     font-size: 32px;
     font-weight: 700;
     margin: 0;
@@ -241,6 +260,96 @@ const projects = allProjects.sort(
     font-size: 14px;
     color: #666;
     margin: 0;
+  }
+
+  .search-control {
+    position: relative;
+    width: 240px;
+    margin-right: auto;
+    color: #111;
+  }
+
+  .search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    pointer-events: none;
+  }
+
+  .search-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 36px 9px 38px;
+    font-size: 14px;
+    font-family: inherit;
+    color: inherit;
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 999px;
+    outline: none;
+    transition: border-color 0.15s ease;
+  }
+
+  .search-input::placeholder {
+    color: #767676;
+    opacity: 1;
+  }
+
+  .search-input:focus {
+    border-color: #111;
+  }
+
+  .search-clear {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+  }
+
+  .search-clear[hidden],
+  .no-results[hidden] {
+    display: none;
+  }
+
+  .search-clear:hover {
+    color: inherit;
+  }
+
+  .no-results {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 80px 0;
+    text-align: center;
+    font-size: 15px;
+    color: #888;
+  }
+
+  :global(:root[data-theme="dark"]) .search-control {
+    color: #f5f5f5;
+  }
+
+  :global(:root[data-theme="dark"]) .search-input {
+    border-color: #444;
+  }
+
+  :global(:root[data-theme="dark"]) .search-input::placeholder {
+    color: #999;
+  }
+
+  :global(:root[data-theme="dark"]) .search-input:focus {
+    border-color: #f5f5f5;
   }
 
   .sort-control {
@@ -695,6 +804,7 @@ const projects = allProjects.sort(
     }
 
     .page-header h1 {
+      width: 100%;
       font-size: 26px;
     }
 
@@ -702,6 +812,14 @@ const projects = allProjects.sort(
       gap: 12px;
       width: 100%;
       justify-content: space-between;
+    }
+
+    .search-control {
+      width: 100%;
+    }
+
+    .search-input {
+      font-size: 16px;
     }
   }
 </style>
@@ -718,6 +836,9 @@ const projects = allProjects.sort(
   let currentSort = "popularity";
   const clearButton = document.getElementById("clear-filters");
   const resultCount = document.querySelector(".result-count");
+  const searchInput = document.getElementById("works-search");
+  const searchClear = document.getElementById("search-clear");
+  const noResults = document.getElementById("no-results");
 
   const savedScroll = sessionStorage.getItem("worksScrollY");
   if (savedScroll !== null) {
@@ -746,19 +867,32 @@ const projects = allProjects.sort(
     return matchesDiscipline && matchesCategory;
   }
 
+  function getSearchTerms() {
+    return searchInput.value.normalize("NFKC").toLowerCase().split(/\s+/).filter(Boolean);
+  }
+
+  function cardMatchesSearch(card, terms) {
+    return terms.every((term) => card.dataset.search.includes(term));
+  }
+
   function applyFilters() {
+    const searchTerms = getSearchTerms();
     const checkedDisciplines = getCheckedValues(disciplineCheckboxes);
     const checkedCategories = getCheckedValues(categoryCheckboxes);
 
     let visibleCount = 0;
 
     cards.forEach((card) => {
-      const shouldShow = cardMatchesFilters(card, checkedDisciplines, checkedCategories);
+      const shouldShow =
+        cardMatchesFilters(card, checkedDisciplines, checkedCategories) &&
+        cardMatchesSearch(card, searchTerms);
       card.style.display = shouldShow ? "" : "none";
       if (shouldShow) visibleCount++;
     });
 
     resultCount.textContent = `${visibleCount} projects`;
+    noResults.hidden = visibleCount > 0;
+    searchClear.hidden = searchInput.value === "";
   }
 
   function applySort() {
@@ -780,6 +914,48 @@ const projects = allProjects.sort(
   categoryCheckboxes.forEach((cb) =>
     cb.addEventListener("change", applyFilters)
   );
+
+  // Once the search is edited by hand, a ?search= link no longer matches it
+  function dropSearchFromUrl() {
+    if (new URLSearchParams(window.location.search).has("search")) {
+      window.history.replaceState({}, "", "/works");
+    }
+  }
+
+  searchInput.addEventListener("input", () => {
+    dropSearchFromUrl();
+    applyFilters();
+  });
+
+  searchClear.addEventListener("click", () => {
+    searchInput.value = "";
+    dropSearchFromUrl();
+    applyFilters();
+    searchInput.focus();
+  });
+
+  function updateSearchLanguage() {
+    const isEn = document.documentElement.getAttribute("data-lang") === "en";
+    const label = isEn ? "Search projects" : "搜尋作品";
+    searchInput.placeholder = label;
+    searchInput.setAttribute("aria-label", label);
+  }
+
+  updateSearchLanguage();
+  new MutationObserver(updateSearchLanguage).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["data-lang"],
+  });
+
+  // Opened from a tag link, e.g. /works?search=Vivobook
+  const searchFromUrl = new URLSearchParams(window.location.search).get("search");
+  if (searchFromUrl) {
+    searchInput.value = searchFromUrl;
+    if (savedScroll !== null) window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  // Browsers can restore typed text after Back or refresh
+  if (searchInput.value) applyFilters();
 
   sortButton.addEventListener("click", (e) => {
     e.stopPropagation();
@@ -820,6 +996,8 @@ const projects = allProjects.sort(
   clearButton.addEventListener("click", () => {
     disciplineCheckboxes.forEach((cb) => (cb.checked = false));
     categoryCheckboxes.forEach((cb) => (cb.checked = false));
+    searchInput.value = "";
+    dropSearchFromUrl();
     applyFilters();
   });
 
@@ -950,6 +1128,25 @@ const projects = allProjects.sort(
   });
 
   modalClose.addEventListener("click", () => closeModal());
+
+  // Clicking a tag inside the modal closes it and searches for that tag
+  modalBody.addEventListener("click", (e) => {
+    const link = e.target.closest("a[data-search-tag]");
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey) return;
+
+    e.preventDefault();
+    const tag = link.dataset.searchTag;
+
+    closeModal();
+    window.history.replaceState({}, "", `/works?search=${encodeURIComponent(tag)}`);
+
+    disciplineCheckboxes.forEach((cb) => (cb.checked = false));
+    categoryCheckboxes.forEach((cb) => (cb.checked = false));
+    searchInput.value = tag;
+    applyFilters();
+    updateFilterCount();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  });
 
   backdrop.addEventListener("click", (e) => {
     if (e.target === backdrop) {

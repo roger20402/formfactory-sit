@@ -1,8 +1,8 @@
 ---
 popularity: 78
 title:
-  zh: "ASUS Business Solution"
-  en: "ASUS Business Solution"
+  zh: "ASUS Business Solution - 服務介紹"
+  en: "ASUS Business Solution - Service Introduction"
 client: "ASUS 華碩"
 date: 2025-09-01
 disciplines:
