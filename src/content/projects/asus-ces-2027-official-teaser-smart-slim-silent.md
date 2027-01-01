@@ -15,6 +15,7 @@ categories:
 tags:
   - "Vapor Chamber"
   - "Vivobook"
+  - "Reveal"
 shortDescription:
   zh: "為 ASUS Vivobook 製作的 CES 2027 官方前導預告 3D 動畫。"
   en: "3D animation for the official ASUS Vivobook teaser for CES 2027."

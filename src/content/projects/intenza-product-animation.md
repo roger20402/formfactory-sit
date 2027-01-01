@@ -9,6 +9,10 @@ disciplines:
   - 3d-animation
 categories:
   - product-animation
+tags:
+  - "Gym Equipment"
+  - "Workout"
+  - "Reveal"
 shortDescription:
   zh: "為高端健身器材品牌 Intenza 最新產品線製作的黑暗風格 3D 產品動畫，以邊緣光揭示與超高清材質特寫呈現品牌奢華質感。"
   en: "Dark-aesthetic 3D product animation for premium fitness equipment brand Intenza, featuring rim-light reveals and hyper-realistic material close-ups."
