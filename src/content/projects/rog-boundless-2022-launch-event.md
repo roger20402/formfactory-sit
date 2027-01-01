@@ -31,7 +31,7 @@ stills:
   - type: "image"
     src: "/projects/rog-boundless-2022-launch-event/4.jpg"
   - type: "image"
-    src: "/projects/rog-boundless-2022-launch-event/5.png"
+    src: "/projects/rog-boundless-2022-launch-event/5.jpg"
 featured: true
 ---
 

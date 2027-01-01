@@ -19,7 +19,7 @@ revealImage: "/projects/huachen-days-of-profound-love-for-you-mv/0.jpg"
 stills:
 
   - type: "image"
-    src: "/projects/huachen-days-of-profound-love-for-you-mv/1.png"
+    src: "/projects/huachen-days-of-profound-love-for-you-mv/1.jpg"
   - type: "image"
     src: "/projects/huachen-days-of-profound-love-for-you-mv/2.png"
   - type: "image"

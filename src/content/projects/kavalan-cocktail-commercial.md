@@ -15,13 +15,13 @@ categories:
 shortDescription:
   zh: "為 Kavalan 噶瑪蘭調酒製作的 3D 產品動畫廣告。"
   en: "3D product animation commercial for Kavalan's cocktails."
-heroImage: "/projects/kavalan-cocktail-commercial/1.png"
+heroImage: "/projects/kavalan-cocktail-commercial/1.jpg"
 stills:
   
   - type: "image"
-    src: "/projects/kavalan-cocktail-commercial/1.png"
+    src: "/projects/kavalan-cocktail-commercial/1.jpg"
   - type: "image"
-    src: "/projects/kavalan-cocktail-commercial/2.png"
+    src: "/projects/kavalan-cocktail-commercial/2.jpg"
   
 finalWork:
   - type: "video"

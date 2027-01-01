@@ -14,12 +14,12 @@ categories:
 shortDescription:
   zh: "為 ASUS 華碩製作的抗菌防護功能商業廣告，結合 3D 動畫、VFX 與合成技術呈現產品科技感。"
   en: "Commercial VFX, compositing and 3D animation for ASUS's Anti-Bacterial Guard feature campaign."
-heroImage: "/projects/asus-anti-bacterial-commercial/1.png"
+heroImage: "/projects/asus-anti-bacterial-commercial/1.jpg"
 stills:
   - type: "image"
-    src: "/projects/asus-anti-bacterial-commercial/1.png"
+    src: "/projects/asus-anti-bacterial-commercial/1.jpg"
   - type: "image"
-    src: "/projects/asus-anti-bacterial-commercial/2.png"
+    src: "/projects/asus-anti-bacterial-commercial/2.jpg"
 showreel:
   - type: "video"
     src: "https://www.youtube.com/embed/iqjlk9S4Xqc/"

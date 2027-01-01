@@ -17,8 +17,6 @@ heroImage: "/projects/aorus-15-and-17-commercial/1.png"
 stills:
   - type: "image"
     src: "/projects/aorus-15-and-17-commercial/1.png"
-  - type: "image"
-    src: "/projects/aorus-15-and-17-commercial/2.png"
 finalWork:
   - type: "video"
     src: "https://www.youtube.com/embed/20cpfSl-w38/"

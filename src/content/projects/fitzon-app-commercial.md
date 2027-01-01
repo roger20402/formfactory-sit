@@ -15,15 +15,15 @@ categories:
 shortDescription:
   zh: "FitzOn - 行銷動畫"
   en: "FitzOn - Commercial"
-heroImage: "/projects/fitzon-app-commercial/2.png"
+heroImage: "/projects/fitzon-app-commercial/2.jpg"
 stills:
   
   - type: "image"
-    src: "/projects/fitzon-app-commercial/1.png"
+    src: "/projects/fitzon-app-commercial/1.jpg"
   - type: "image"
-    src: "/projects/fitzon-app-commercial/2.png"
+    src: "/projects/fitzon-app-commercial/2.jpg"
   - type: "image"
-    src: "/projects/fitzon-app-commercial/3.png"
+    src: "/projects/fitzon-app-commercial/3.jpg"
 
 finalWork:
   - type: "video"

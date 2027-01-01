@@ -14,13 +14,13 @@ categories:
 shortDescription:
   zh: "為波波錢包 PoWallet App 廣告製作的視覺特效與合成。"
   en: "VFX and compositing for the PoWallet app commercial."
-heroImage: "/projects/powallet-app-commercial/1.png"
+heroImage: "/projects/powallet-app-commercial/1.jpg"
 stills:
   
   - type: "image"
-    src: "/projects/powallet-app-commercial/1.png"
+    src: "/projects/powallet-app-commercial/1.jpg"
   - type: "image"
-    src: "/projects/powallet-app-commercial/2.png"
+    src: "/projects/powallet-app-commercial/2.jpg"
   
 showreel:
   - type: "instagram"

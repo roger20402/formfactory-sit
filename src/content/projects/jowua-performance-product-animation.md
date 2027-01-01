@@ -22,8 +22,6 @@ stills:
     src: "/projects/jowua-performance-product-animation/3.jpg"
   - type: "image"
     src: "/projects/jowua-performance-product-animation/4.jpg"
-  - type: "image"
-    src: "/projects/jowua-performance-product-animation/5.jpg"
 showreel:
   - type: "instagram"
     src: "https://www.instagram.com/reel/DV2w5mLCPgn/"
