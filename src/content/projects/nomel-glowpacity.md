@@ -10,6 +10,11 @@ disciplines:
 categories:
   - product-animation
   - commercial
+tags:
+  - "Conveyor Belt"
+  - "Metallic"
+  - "Cosmetics"
+  - "Skin Care"
 shortDescription:
   zh: "為台灣保養品牌 Nomel 的 Glowpacity 系列製作的 3D 產品動畫商業影片。"
   en: "3D product animation commercial for Nomel's Glowpacity skincare line, featuring melt, oil and mist."
